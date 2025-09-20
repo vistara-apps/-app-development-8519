@@ -19,13 +19,13 @@ export default {
         'md': '10px',
         'sm': '6px',
       },
+      boxShadow: {
+        'card': '0 2px 4px hsla(0, 0%, 0%, 0.05), 0 4px 8px hsla(0, 0%, 0%, 0.05)',
+      },
       spacing: {
         'lg': '20px',
         'md': '12px',
         'sm': '8px',
-      },
-      boxShadow: {
-        'card': '0 2px 4px hsla(0, 0%, 0%, 0.05), 0 4px 8px hsla(0, 0%, 0%, 0.05)',
       },
       animation: {
         'fade-in': 'fadeIn 250ms cubic-bezier(0.4, 0, 0.2, 1)',
